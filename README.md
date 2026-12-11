@@ -1,12 +1,38 @@
-# 📚 Librería — JDBC con patrón MVC + DAO
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="Librería" width="100%"/>
+</a>
+
+<br/>
+
+![Java](https://img.shields.io/badge/Java-21-92400E?style=for-the-badge&logo=openjdk&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-puro-92400E?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-base_de_datos-92400E?style=for-the-badge&logo=mysql&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-build-92400E?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Patrón](https://img.shields.io/badge/Patr%C3%B3n-MVC_+_DAO-92400E?style=for-the-badge)
+
+**Gestiona los libros de una librería guardados en MySQL.**<br/>
+JDBC puro con arquitectura MVC y DAO.
+
+[Funcionalidades](#funcionalidades) ·
+[Tecnologías](#tecnologías) ·
+[Arquitectura](#arquitectura) ·
+[Cómo ejecutarlo](#cómo-ejecutarlo) ·
+[Capturas](#capturas) ·
+[Lo que aprendí](#lo-que-aprendí)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Aplicación de consola en **Java 21** que gestiona (CRUD completo) los libros de una librería guardados en **MySQL**, usando **JDBC** puro y una arquitectura **MVC con DAO**.
 
 Proyecto de práctica de la formación de desarrollo de software en **Campuslands** (Sesión 18: JDBC con patrón MVC).
 
----
-
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **Registrar** un libro (título, autor y precio).
 - **Listar** todos los libros, ordenados por id.
@@ -18,7 +44,7 @@ Proyecto de práctica de la formación de desarrollo de software en **Campusland
 
 ---
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 | Tecnología | Uso |
 |---|---|
@@ -32,7 +58,7 @@ Proyecto de práctica de la formación de desarrollo de software en **Campusland
 
 ---
 
-## 🏗️ Arquitectura
+## Arquitectura
 
 El código está dividido en capas. Cada una tiene una sola responsabilidad y solo habla con la de al lado.
 
@@ -72,7 +98,7 @@ src/main/java/org/example
 
 ---
 
-## 🚀 Cómo ejecutarlo
+## Cómo ejecutarlo
 
 ### 1. Requisitos
 
@@ -100,7 +126,7 @@ Abre el proyecto en IntelliJ, deja que Maven descargue las dependencias y ejecut
 
 ---
 
-## 📸 Capturas
+## Capturas
 
 ### Ejecución en consola
 
@@ -138,7 +164,7 @@ Qué muestra esta ejecución:
 
 ---
 
-## 📖 Lo que aprendí
+## Lo que aprendí
 
 - Cómo conectarse a MySQL desde Java con JDBC: driver, `Connection`, `PreparedStatement` y `ResultSet`.
 - La diferencia entre `executeUpdate()` (INSERT, UPDATE, DELETE) y `executeQuery()` (SELECT).
@@ -152,7 +178,7 @@ Qué muestra esta ejecución:
 
 ---
 
-## 👤 Autor
+## Autor
 
 **Eidan Alexander Carreño Cuadros**
 GitHub: [@Eidan210](https://github.com/Eidan210) · Portafolio: [eidan210.github.io/portafolio-junior](https://eidan210.github.io/portafolio-junior/)
