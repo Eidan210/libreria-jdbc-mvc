@@ -34,6 +34,11 @@ Proyecto de práctica de la formación de desarrollo de software en **Campusland
 
 ## Funcionalidades
 
+<img src="docs/assets/features.svg" alt="CRUD, búsqueda por autor, validación y avisos" width="100%"/>
+
+<details>
+<summary><b>Ver todas las funciones</b></summary>
+
 - **Registrar** un libro (título, autor y precio).
 - **Listar** todos los libros, ordenados por id.
 - **Buscar** libros por autor.
@@ -43,6 +48,8 @@ Proyecto de práctica de la formación de desarrollo de software en **Campusland
 - **Validar** los datos antes de tocar la base de datos: rechaza títulos o autores vacíos, precios menores o iguales a 0, ids menores o iguales a 0 y búsquedas sin autor.
 
 ---
+
+</details>
 
 ## Tecnologías
 
@@ -59,6 +66,8 @@ Proyecto de práctica de la formación de desarrollo de software en **Campusland
 ---
 
 ## Arquitectura
+
+<img src="docs/assets/flow.svg" alt="Main, Controlador, DAO y MySQL" width="100%"/>
 
 El código está dividido en capas. Cada una tiene una sola responsabilidad y solo habla con la de al lado.
 
